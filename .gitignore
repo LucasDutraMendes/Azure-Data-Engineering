@@ -1,0 +1,24 @@
+# Secrets and environment-specific configuration
+.env
+.env.*
+!.env.example
+*.local.json
+*.pem
+*.key
+*.pfx
+*.tfstate
+*.tfstate.*
+.terraform/
+# Raw datasets and outputs
+data/
+*.csv
+*.parquet
+*.pkl
+*.zip
+# Python and editors
+.venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.vscode/
+.idea/
